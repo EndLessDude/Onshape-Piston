@@ -11,6 +11,24 @@ My design includes the following parts:
 - Connecting Rod: The part that moves the force from the piston to the crankshaft.
 - Rod bearing: A smooth insert that lets the rod spin freely on the crankshaft.
 
+## Images:
+- Isometric View:
+
+<img width="565" height="628" alt="Isometric_View" src="https://github.com/user-attachments/assets/7082c408-6cca-4ef7-94f4-53f42363ed6d" />
+
+- Front View:
+
+<img width="310" height="488" alt="Front_View" src="https://github.com/user-attachments/assets/bc202ecd-4478-438f-a9f8-2130627cd4fb" />
+
+- Botton View:
+
+<img width="428" height="281" alt="Bottom_View" src="https://github.com/user-attachments/assets/777efbda-1caa-41cf-970d-279357352400" />
+
+- Top View:
+
+<img width="378" height="295" alt="Top_View" src="https://github.com/user-attachments/assets/720a9fb2-236c-4c92-82ca-b4f70ab66d25" />
+
+
 ## Project Access/Usage:
 Onshape link: https://cad.onshape.com/documents/6b9c6c0743535657905d2399/w/5c75fbc38a07ae5a80378a6e/e/a781c21170eb18971778938e?renderMode=0&uiState=6a5bd78948897a8ff5172af1
 
